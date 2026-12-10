@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.24863000214099884,
+      0.25762999057769775,
+      0.2650600075721741
+    ],
+    "bounds_min": [
+      -0.24863000214099884,
+      0.0,
+      -0.600350022315979
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 1.454567551612854,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.12881499528884888,
+      -0.16764500737190247
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 23,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 1.454567551612854,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 12180,
+    "vertex_count": 6172,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 192704,
+    "path": "\\\\?\\C:\\github\\eco-intent\\petauroides-volans\\dist\\petauroides-volans.10d",
+    "sha256": "362cc91e7f3da4efa244e7b6b5774343abfa7b8a801599e08c643ee9f0cf380a"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 133214,
+      "camera_distance_applied": 1.454567551612854,
+      "camera_distance_requested": 1.454567551612854,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.12881499528884888,
+        -0.16764500737190247
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "d6f5b1f90a205ed04ae0feb9c3b18dcdf3ee06350dbb815a839c1efe841b4dcc",
+      "width": 2048
+    },
+    {
+      "bytes": 142076,
+      "camera_distance_applied": 1.454567551612854,
+      "camera_distance_requested": 1.454567551612854,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.12881499528884888,
+        -0.16764500737190247
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "8c86a7ac4c499b23ddd0c66643cb10bb7420ab0120b4584b6d4d25b1da891c10",
+      "width": 2048
+    },
+    {
+      "bytes": 130825,
+      "camera_distance_applied": 1.454567551612854,
+      "camera_distance_requested": 1.454567551612854,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.12881499528884888,
+        -0.16764500737190247
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "9e55dd4d34b6bf22bc83e316fef9747f64bd1cd91ef2a492c82871fb37a5e1fe",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-22",
+  "slug": "petauroides-volans",
+  "inspected_by_generator": false
+}

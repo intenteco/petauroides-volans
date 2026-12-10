@@ -1,0 +1,22 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/petauroides-volans> a eco:MammalSpecimen ;
+    dct:title "Greater Glider" ;
+    dwc:scientificName "Petauroides volans" ;
+    dwc:vernacularName "Greater glider" ;
+    dwc:order "Diprotodontia" ;
+    dwc:family "Pseudocheiridae" ;
+    eco:bodyPlan "glider" ;
+    eco:bodyLengthM "0.4"^^xsd:decimal ;
+    eco:tailLengthM "0.5"^^xsd:decimal ;
+    eco:spanM "0.8"^^xsd:decimal ;
+    eco:adultMassKg "1.3"^^xsd:decimal ;
+    eco:groundContact "paw_y_0" ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/petauroides-volans#socket_paw_plant> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/petauroides-volans#socket_snout_forage> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/petauroides-volans#socket_tail_or_patagium> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/petauroides-volans#socket_gaze> .
