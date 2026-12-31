@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/petauroides-volans"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/petauroides-volans"
 "@type": "HypermediaAssetManifest"
 name: "petauroides-volans"
 slug: "petauroides-volans"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:d84e6a0e2f8031121aeb23063095e367ae0ac11dfae734357a4be4c933460e5d"
   pre_upgrade_sha256: "d84e6a0e2f8031121aeb23063095e367ae0ac11dfae734357a4be4c933460e5d"
+
+spatial_boundaries:
+  aabb_min_m: [-0.2486, 0.0, -0.6004]
+  aabb_max_m: [0.2486, 0.2576, 0.2651]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"
