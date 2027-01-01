@@ -19,7 +19,7 @@
       0.12881499528884888,
       -0.16764500737190247
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 23,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 12180,
     "vertex_count": 6172,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 192704,
-    "path": "\\/?/<workspace>/eco-intent/petauroides-volans/dist/petauroides-volans.10d",
-    "sha256": "362cc91e7f3da4efa244e7b6b5774343abfa7b8a801599e08c643ee9f0cf380a"
+    "bytes": 1834880,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\petauroides-volans\\subd\\export\\petauroides-volans-pbr.10d",
+    "sha256": "4f2327e574f185b35a9851904236bfec8052e1f1da7a1814081fd56582e37698"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 133214,
+      "bytes": 4764981,
       "camera_distance_applied": 1.454567551612854,
       "camera_distance_requested": 1.454567551612854,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "d6f5b1f90a205ed04ae0feb9c3b18dcdf3ee06350dbb815a839c1efe841b4dcc",
+      "sha256": "359c69eb9f6fb074921fbc1215694d37b60239a0a1dcc6f7783bb77a06dc6c76",
       "width": 2048
     },
     {
-      "bytes": 142076,
+      "bytes": 4758243,
       "camera_distance_applied": 1.454567551612854,
       "camera_distance_requested": 1.454567551612854,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "8c86a7ac4c499b23ddd0c66643cb10bb7420ab0120b4584b6d4d25b1da891c10",
+      "sha256": "91f98501acd4e4fc78967e87bc6bec9ff01457eb4b8670cf442ae6cbb80aa121",
       "width": 2048
     },
     {
-      "bytes": 130825,
+      "bytes": 4736495,
       "camera_distance_applied": 1.454567551612854,
       "camera_distance_requested": 1.454567551612854,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "9e55dd4d34b6bf22bc83e316fef9747f64bd1cd91ef2a492c82871fb37a5e1fe",
+      "sha256": "1ce50974b813835a8c837856799e48ad9418f83a4965a3723b94e37e145903da",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-22",
-  "slug": "petauroides-volans",
-  "inspected_by_generator": false
+  ]
 }
