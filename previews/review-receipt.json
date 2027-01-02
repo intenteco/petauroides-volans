@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1391040,
-    "path": "\\\\?\\C:\\github\\eco-intent\\petauroides-volans\\dist\\petauroides-volans-pbr.10d",
+    "path": "petauroides-volans/dist/petauroides-volans-pbr.10d",
     "sha256": "60cf99bed3ab8ed6d5ea99deb13c04fd57c5f59bd0d5081e9819eee41a63338b"
   },
   "textures": {
     "asset_key": "outputs/petauroides-volans-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\petauroides-volans\\dist\\petauroides-volans.hmc",
+    "hmc_path": "petauroides-volans/dist/petauroides-volans.hmc",
     "hmc_sha256": "2bf9918e55a25ed0c99df17ca7188c4dae5a20606c3e3724b30a42fe1e5e6269",
     "requested": 2,
     "resident": 2
