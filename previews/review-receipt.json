@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "absent-renderer-derived",
     "requested_camera_distance": 3.685335397720337,
     "screen_space_ao_available": true,
@@ -61,20 +61,20 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1391040,
-    "path": "\\\\?\\C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_petauroides-volans_27274v0k\\petauroides-volans-pbr.10d",
+    "path": "\\\\?\\C:\\github\\eco-intent\\petauroides-volans\\dist\\petauroides-volans-pbr.10d",
     "sha256": "60cf99bed3ab8ed6d5ea99deb13c04fd57c5f59bd0d5081e9819eee41a63338b"
   },
   "textures": {
     "asset_key": "outputs/petauroides-volans-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_petauroides-volans_27274v0k\\stage\\petauroides-volans.hmc",
+    "hmc_path": "C:\\github\\eco-intent\\petauroides-volans\\dist\\petauroides-volans.hmc",
     "hmc_sha256": "2bf9918e55a25ed0c99df17ca7188c4dae5a20606c3e3724b30a42fe1e5e6269",
     "requested": 2,
     "resident": 2
   },
   "views": [
     {
-      "bytes": 4901352,
+      "bytes": 706759,
       "camera_distance_applied": 3.685335397720337,
       "camera_distance_requested": 3.685335397720337,
       "camera_pitch": 0.2800000011920929,
@@ -85,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "6e2abf4fd4f1e3f30e4c810fdd4598ffd887491813632d03e97cec82f05a3833",
-      "width": 2048
+      "height": 768,
+      "sha256": "5534816bfa0fcd4ef8df6453c3d8ca7cd0765594387c8e178c42e85d32fbb17c",
+      "width": 768
     },
     {
-      "bytes": 4805915,
+      "bytes": 688695,
       "camera_distance_applied": 3.685335397720337,
       "camera_distance_requested": 3.685335397720337,
       "camera_pitch": 0.11999999731779099,
@@ -101,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "02c8d37a193b5b7bfb14dfef63fc5c9c00f8efabed9c73fdbd8409d0abe6cf92",
-      "width": 2048
+      "height": 768,
+      "sha256": "a73ffbc8c266ba0783cee958c4a67852881241bfba34eaeffe42cfa9d1219ff7",
+      "width": 768
     },
     {
-      "bytes": 4888637,
+      "bytes": 704725,
       "camera_distance_applied": 3.685335397720337,
       "camera_distance_requested": 3.685335397720337,
       "camera_pitch": 0.11999999731779099,
@@ -117,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "00f32e48dfc29f60c3017702b98fd563670792270c91e330762ea96ad1fabda7",
-      "width": 2048
+      "height": 768,
+      "sha256": "78c6a668e7750fdc902f9f876fbaea0e41097bc5b3025f5fd751e68c99a26969",
+      "width": 768
     }
   ]
 }
